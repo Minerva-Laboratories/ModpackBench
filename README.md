@@ -8,6 +8,10 @@ ModpackBench is part of [Play by Code](https://github.com/Minerva-Laboratories/P
 
 *Each plate is one quest of Compact Claustrophobia.*
 
+![The player fights in a desert, stands beside large machines, runs along a cliff and catches fire in the Nether](images/dj2-tour.webp)
+
+*Divine Journey 2: the Atum dimension, the machines at the base, and the Nether. The game runs faster than normal.*
+
 ## The benches
 
 | Bench | Short name | Minecraft | Quests | Primary goal | Status |
